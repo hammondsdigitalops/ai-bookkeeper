@@ -1,0 +1,16 @@
+# Generated reports (don't commit real client data)
+close-report.md
+*-report.md
+
+# Real client transaction files — keep these OUT of the public repo
+clients/
+*-real.csv
+*-private.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
