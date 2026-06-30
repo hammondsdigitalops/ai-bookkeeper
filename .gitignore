@@ -1,6 +1,8 @@
-# Generated reports (don't commit real client data)
+# Generated reports & exports (don't commit real client data)
 close-report.md
 *-report.md
+output/
+ledger.csv
 
 # Real client transaction files — keep these OUT of the public repo
 clients/

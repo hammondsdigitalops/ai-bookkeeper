@@ -9,23 +9,27 @@ Built as a [Claude Skill](https://docs.claude.com), so you run it just by talkin
 > bookkeeping *assistant*, not your accountant.
 
 ## What it does (controller-grade, not just categorizing)
+- ✅ **Plain-English summary** — a 4-line read-this-first an owner actually understands
 - ✅ **Corrected P&L** — splits money-out into *confirmed expenses / pending review /
   excluded non-expenses*, so transfers & owner draws don't fake-inflate your costs
+- ✅ **Revenue breakdown** — top clients, **client-concentration risk**, recurring vs one-time
 - ✅ **Categorizes** every transaction with an editable rule set
 - ✅ **Catches duplicates** — double-charged subscriptions, accidental re-runs
 - ✅ **Finds unbilled revenue** — detects gaps in your invoice sequence ("did #1047 get paid?")
 - ✅ **1099 watchlist** — flags contractors paid $600+ who need a 1099-NEC
 - ✅ **Subscription audit** — total software burn + annualized run-rate
-- ✅ **Tax set-aside estimate** — how much to park for quarterly taxes (not advice)
+- ✅ **Tax set-aside estimate + next quarterly due date** (not advice)
 - ✅ **Health metrics** — profit margin, biggest cost, annual run-rate projection
 - ✅ **Flags personal-vs-business** — Amazon, restaurants, Venmo, ATM, owner transfers
-- ✅ Outputs a clean markdown report a non-accountant can actually read
+- ✅ **Exports** a CPA-ready categorized ledger CSV + report (`--export`)
 
 ## Quick start
 ```bash
-# 1. Drop your bank/Stripe/PayPal CSV in (needs a description + amount column)
-# 2. Run the close:
-python categorize.py samples/sample-transactions.csv --out close-report.md
+# Print a full close to the screen:
+python categorize.py samples/sample-transactions.csv
+
+# Or export CPA-ready files (close-report.md + categorized ledger.csv):
+python categorize.py samples/sample-transactions.csv --export output
 ```
 Or just tell Claude: *"Run my books"* and hand it the file.
 
