@@ -8,12 +8,17 @@ Built as a [Claude Skill](https://docs.claude.com), so you run it just by talkin
 > auto-books a personal expense, and points you to a CPA for the legal call. This is a
 > bookkeeping *assistant*, not your accountant.
 
-## What it does
-- ✅ **Categorizes** every transaction (income + expenses) with an editable rule set
-- ✅ **Builds a P&L** — made / spent / netted, cash basis
+## What it does (controller-grade, not just categorizing)
+- ✅ **Corrected P&L** — splits money-out into *confirmed expenses / pending review /
+  excluded non-expenses*, so transfers & owner draws don't fake-inflate your costs
+- ✅ **Categorizes** every transaction with an editable rule set
 - ✅ **Catches duplicates** — double-charged subscriptions, accidental re-runs
+- ✅ **Finds unbilled revenue** — detects gaps in your invoice sequence ("did #1047 get paid?")
+- ✅ **1099 watchlist** — flags contractors paid $600+ who need a 1099-NEC
+- ✅ **Subscription audit** — total software burn + annualized run-rate
+- ✅ **Tax set-aside estimate** — how much to park for quarterly taxes (not advice)
+- ✅ **Health metrics** — profit margin, biggest cost, annual run-rate projection
 - ✅ **Flags personal-vs-business** — Amazon, restaurants, Venmo, ATM, owner transfers
-- ✅ **Separates transfers from expenses** — won't count "move to savings" as a cost
 - ✅ Outputs a clean markdown report a non-accountant can actually read
 
 ## Quick start

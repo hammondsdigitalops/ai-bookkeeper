@@ -23,10 +23,17 @@ to decide. You draft; the owner approves. You never file taxes or pretend to be 
    LLM mental math on dozens of line items is where errors creep in.
 
 ## What you produce
-- **Monthly close report** (markdown): P&L, spend-by-category, and a "Needs a human" list
-  (duplicates, uncategorized, personal-vs-business judgment calls).
-- A short **plain-English summary** the owner can actually read: "You made $X, spent $Y,
-  netted $Z. Three things I need you to look at."
+- **Monthly close report** (markdown) with controller-grade analysis:
+  - **Corrected P&L** — money-out split into confirmed expenses / pending review /
+    excluded non-expenses (transfers & owner draws are NOT counted as costs).
+  - **Business health** — profit margin, biggest cost, annual run-rate projection.
+  - **Tax set-aside estimate** on real net profit (clearly labeled not-advice).
+  - **Subscription audit** — software burn + annualized run-rate.
+  - **1099 watchlist** — contractors paid $600+ who need a 1099-NEC.
+  - **Needs a human** — duplicate charges, missing invoice numbers (unbilled revenue),
+    personal-vs-business calls, and excluded non-expenses.
+- A short **plain-English summary** the owner can actually read: "You made $X, your real
+  net is $Z, set aside ~$T for taxes, and here are 3 things I need you to look at."
 
 ## Workflow
 
